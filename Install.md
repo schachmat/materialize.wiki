@@ -29,19 +29,19 @@ git --git-dir=$HOME/code/materialize.git --work-tree=$HOME status
 
 For each `$FILE`, either:
 
-### Merge:
-
-```
-git --git-dir=$HOME/code/materialize.git --work-tree=$HOME add -p $FILE
-git --git-dir=$HOME/code/materialize.git --work-tree=$HOME commit $FILE
-```
-
 ### Use From Repo
 
 To use a single (multiple impossible) file (e.g. `~/.profile`) from the repo and overwrite the existing local file completely:
 
 ```
 git --git-dir=$HOME/code/materialize.git --work-tree=$HOME checkout HEAD -- $FILE
+```
+
+### Merge
+
+```
+git --git-dir=$HOME/code/materialize.git --work-tree=$HOME add -p $FILE
+git --git-dir=$HOME/code/materialize.git --work-tree=$HOME commit $FILE
 ```
 
 # (Optional) Verify git Configuration
